@@ -1,19 +1,42 @@
-# Python
+# Environments / Python
 __pycache__/
-*.pyc
-venv/
+*.py[cod]
 .venv/
+venv/
 env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.vscode/
+.idea/
 
-# Secrets
+# Credentials
 .env
+.env.*
+!.env.example
+*.pem
+*.key
 
-# Outputs / logs
-*.log
+# Generated outputs
+KMCO_out/
+out/
 outputs/
 reports/
-data/
+in/*.json
+kmco_pipeline/cache/
+*.log
 *.jsonl
+*.docx
+*.pdf
 
-# VS Code
-.vscode/
+# Build artefacts and duplicate workspace
+src/build/
+src/dist/
+build/
+dist/
+*.exe
+*.spec.bak
+Formatter/Input/
+Formatter/Output/
+News Last 48H/

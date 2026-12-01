@@ -1,0 +1,6 @@
+# Small, illustrative RSS sample for trying the standalone collector.
+# URL availability may change; this is not a guaranteed live-data service.
+feeds:
+  - https://feeds.bbci.co.uk/news/business/rss.xml
+  - https://www.rba.gov.au/rss/rss.xml
+  - https://www.bankofcanada.ca/feeds/press-releases/
